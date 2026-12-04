@@ -1,7 +1,10 @@
 import time
+import keyboard
 
-while True:
-    print('Кладем заготовку')
+i = 0
+while not keyboard.is_pressed('Esc'):
+    i += 1
+    print(f'Кладем заготовку № {i}')
     time.sleep(2)
     print('Подводим шлифовальный круг')
     time.sleep(2)

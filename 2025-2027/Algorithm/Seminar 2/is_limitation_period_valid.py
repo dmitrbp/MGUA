@@ -6,5 +6,5 @@ def is_limitation_period_valid(violation_date):
     return current_date - violation_date <= limitation_period
 
 # Пример использования
-violation_date = datetime(2020, 5, 10).date()
+violation_date = datetime(2025, 5, 10).date()
 print(is_limitation_period_valid(violation_date))  # False (если сейчас 2025 год)

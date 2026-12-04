@@ -4,12 +4,14 @@ def calculate_travel_time():
     speed = float(input("Введите среднюю скорость (км/ч): "))
 
     # Вычисление времени
-    time_hours = distance / speed
-    time_minutes = time_hours * 60
+    time = distance / speed
+    part_hours = int(time)
+    part_minutes = int(time * 60) % 60
+    part_seconds = int(time * 3600) % 60
 
     # Вывод результата
-    print(f"Время в пути: {time_hours:.2f} часов")
-    print(f"Или {time_minutes:.2f} минут")
+    print(f"Время в пути: {time:.4f} = "
+          f"{part_hours:02d}:{part_minutes:02d}:{part_seconds:02d}")
 
 
 # Запуск алгоритма

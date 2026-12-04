@@ -44,5 +44,5 @@ def test_find_max_min():
     print("Все тесты прошли успешно, find_max_min работает корректно")
 
 # Запуск тестов
-test_find_max()
-test_find_max_min()
+# test_find_max()
+# test_find_max_min()

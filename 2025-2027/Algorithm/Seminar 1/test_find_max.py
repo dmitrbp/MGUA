@@ -20,4 +20,4 @@ def test_find_max():
     print("Все тесты прошли успешно!")
 
 # Запуск тестов
-test_find_max()
+# test_find_max()
