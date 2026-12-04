@@ -10,7 +10,7 @@ def calculate_travel_time():
     part_seconds = int(time * 3600) % 60
 
     # Вывод результата
-    print(f"Время в пути: {time:.4f} = "
+    print(f"Время в пути: {time:.4f} час = "
           f"{part_hours:02d}:{part_minutes:02d}:{part_seconds:02d}")
 
 
